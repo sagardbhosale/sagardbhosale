@@ -10,7 +10,7 @@
 ---
 
 ## Executive Brand Philosophy
-I partner with founders, boards, and global investors as an ownership-driven **CEO, COO, and Enterprise Growth Architect**. With **26+ years of cross-functional leadership** across India, Europe, the UK, North America, the UAE, and APAC, I unite commercial revenue engines, multi-site manufacturing and supply-chain discipline, and enterprise IT/AI automation to turn complex challenges into sustainable P&L value.
+I partner with founders, boards, and global investors as an ownership-driven **CEO, COO, and Enterprise Growth Architect**. With **26+ years of cross-functional leadership** across India, Europe, the UK, the Americas, the UAE, and APAC, I unite commercial revenue engines, multi-site manufacturing and supply-chain discipline, and enterprise IT/AI automation to turn complex challenges into sustainable P&L value.
 
 ---
 
