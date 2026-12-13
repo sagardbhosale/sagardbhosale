@@ -30,7 +30,7 @@ I partner with founders, boards, and global investors as an ownership-driven **C
 | **Net TCO & Cost Reduction** | **10% - 15%** net cost savings and gross margin expansion via strategic sourcing and value engineering |
 | **CapEx & Sourcing Velocity** | **12% - 18%** CapEx reduction and **25%** faster procurement lead times on greenfield turnkey EPC projects |
 | **Enterprise IT & Reliability** | **98%+** network uptime (~2% downtime ceiling) across **250+ users** under European GDPR security controls |
-| **Ecosystem & Workforce Scale** | **500+** workforce leadership, **100+** procurement specialists, and **380+** global supplier/partner network |
+| **Ecosystem & Workforce Scale** | **500+** workforce leadership, Procurement Team Leadership, and **380+** global supplier/partner network |
 | **MNC Market Entry Speed** | **48-hour** plug-and-play operational launch model for international MNCs entering India |
 
 ---
